@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+.claude/
+screenshots/*.html
+screenshots/*.mjs
+screenshots/node_modules/
+screenshots/package*.json
